@@ -12,6 +12,7 @@ import org.springframework.ai.chat.memory.MessageWindowChatMemory;
 import org.springframework.ai.openai.OpenAiChatOptions;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.web.client.RestClient;
 
 import java.util.List;
 
@@ -48,6 +49,14 @@ public class AiConfig {
                                 .maxTokens(500)
                                 .build()
                 )
+                .build();
+    }
+
+    @Bean
+    public RestClient restClient(){
+        return RestClient
+                .builder()
+                .baseUrl("http://api.weatherapi.com/v1")
                 .build();
     }
 }
