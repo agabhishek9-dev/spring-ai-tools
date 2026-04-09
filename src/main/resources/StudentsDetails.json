@@ -1,0 +1,282 @@
+[
+  {
+    "id": "S101",
+    "name": "Rahul Sharma",
+    "age": 20,
+    "email": "rahul.sharma101@college.com",
+    "course": "Computer Science",
+    "isActive": true,
+    "address": { "city": "Bangalore", "state": "Karnataka", "pincode": "560001" },
+    "marks": [
+      { "subject": "Maths", "score": 85 },
+      { "subject": "Programming", "score": 92 }
+    ],
+    "attendancePercentage": 88.5
+  },
+  {
+    "id": "S102",
+    "name": "Priya Verma",
+    "age": 21,
+    "email": "priya.verma102@college.com",
+    "course": "Electronics",
+    "isActive": true,
+    "address": { "city": "Delhi", "state": "Delhi", "pincode": "110001" },
+    "marks": [
+      { "subject": "Circuits", "score": 81 },
+      { "subject": "Signals", "score": 76 }
+    ],
+    "attendancePercentage": 91.2
+  },
+  {
+    "id": "S103",
+    "name": "Amit Kumar",
+    "age": 22,
+    "email": "amit.kumar103@college.com",
+    "course": "Mechanical",
+    "isActive": false,
+    "address": { "city": "Lucknow", "state": "UP", "pincode": "226001" },
+    "marks": [
+      { "subject": "Thermodynamics", "score": 72 },
+      { "subject": "Mechanics", "score": 68 }
+    ],
+    "attendancePercentage": 75.0
+  },
+  {
+    "id": "S104",
+    "name": "Sneha Reddy",
+    "age": 20,
+    "email": "sneha.reddy104@college.com",
+    "course": "IT",
+    "isActive": true,
+    "address": { "city": "Hyderabad", "state": "Telangana", "pincode": "500001" },
+    "marks": [
+      { "subject": "DBMS", "score": 90 },
+      { "subject": "Java", "score": 95 }
+    ],
+    "attendancePercentage": 93.4
+  },
+  {
+    "id": "S105",
+    "name": "Vikram Singh",
+    "age": 23,
+    "email": "vikram.singh105@college.com",
+    "course": "Civil",
+    "isActive": true,
+    "address": { "city": "Jaipur", "state": "Rajasthan", "pincode": "302001" },
+    "marks": [
+      { "subject": "Structures", "score": 78 },
+      { "subject": "Surveying", "score": 82 }
+    ],
+    "attendancePercentage": 84.2
+  },
+  {
+    "id": "S106",
+    "name": "Anjali Mehta",
+    "age": 21,
+    "email": "anjali.mehta106@college.com",
+    "course": "Computer Science",
+    "isActive": true,
+    "address": { "city": "Mumbai", "state": "Maharashtra", "pincode": "400001" },
+    "marks": [
+      { "subject": "AI", "score": 88 },
+      { "subject": "ML", "score": 91 }
+    ],
+    "attendancePercentage": 89.6
+  },
+  {
+    "id": "S107",
+    "name": "Rohit Das",
+    "age": 22,
+    "email": "rohit.das107@college.com",
+    "course": "Electronics",
+    "isActive": false,
+    "address": { "city": "Kolkata", "state": "West Bengal", "pincode": "700001" },
+    "marks": [
+      { "subject": "VLSI", "score": 74 },
+      { "subject": "Embedded", "score": 70 }
+    ],
+    "attendancePercentage": 77.3
+  },
+  {
+    "id": "S108",
+    "name": "Pooja Nair",
+    "age": 20,
+    "email": "pooja.nair108@college.com",
+    "course": "IT",
+    "isActive": true,
+    "address": { "city": "Kochi", "state": "Kerala", "pincode": "682001" },
+    "marks": [
+      { "subject": "Web", "score": 86 },
+      { "subject": "Cloud", "score": 89 }
+    ],
+    "attendancePercentage": 90.1
+  },
+  {
+    "id": "S109",
+    "name": "Karan Patel",
+    "age": 23,
+    "email": "karan.patel109@college.com",
+    "course": "Mechanical",
+    "isActive": true,
+    "address": { "city": "Ahmedabad", "state": "Gujarat", "pincode": "380001" },
+    "marks": [
+      { "subject": "Dynamics", "score": 80 },
+      { "subject": "Design", "score": 83 }
+    ],
+    "attendancePercentage": 85.7
+  },
+  {
+    "id": "S110",
+    "name": "Neha Gupta",
+    "age": 21,
+    "email": "neha.gupta110@college.com",
+    "course": "Computer Science",
+    "isActive": true,
+    "address": { "city": "Noida", "state": "UP", "pincode": "201301" },
+    "marks": [
+      { "subject": "DSA", "score": 92 },
+      { "subject": "OS", "score": 87 }
+    ],
+    "attendancePercentage": 94.0
+  },
+  {
+    "id": "S111",
+    "name": "Arjun Iyer",
+    "age": 22,
+    "email": "arjun.iyer111@college.com",
+    "course": "IT",
+    "isActive": true,
+    "address": { "city": "Chennai", "state": "Tamil Nadu", "pincode": "600001" },
+    "marks": [
+      { "subject": "Networks", "score": 84 },
+      { "subject": "Security", "score": 88 }
+    ],
+    "attendancePercentage": 87.3
+  },
+  {
+    "id": "S112",
+    "name": "Simran Kaur",
+    "age": 20,
+    "email": "simran.kaur112@college.com",
+    "course": "Electronics",
+    "isActive": true,
+    "address": { "city": "Chandigarh", "state": "Punjab", "pincode": "160001" },
+    "marks": [
+      { "subject": "Signals", "score": 79 },
+      { "subject": "Communication", "score": 82 }
+    ],
+    "attendancePercentage": 88.9
+  },
+  {
+    "id": "S113",
+    "name": "Deepak Yadav",
+    "age": 23,
+    "email": "deepak.yadav113@college.com",
+    "course": "Civil",
+    "isActive": false,
+    "address": { "city": "Patna", "state": "Bihar", "pincode": "800001" },
+    "marks": [
+      { "subject": "Geotech", "score": 70 },
+      { "subject": "Hydrology", "score": 73 }
+    ],
+    "attendancePercentage": 74.6
+  },
+  {
+    "id": "S114",
+    "name": "Meera Joshi",
+    "age": 21,
+    "email": "meera.joshi114@college.com",
+    "course": "Computer Science",
+    "isActive": true,
+    "address": { "city": "Pune", "state": "Maharashtra", "pincode": "411001" },
+    "marks": [
+      { "subject": "AI", "score": 91 },
+      { "subject": "DBMS", "score": 89 }
+    ],
+    "attendancePercentage": 92.5
+  },
+  {
+    "id": "S115",
+    "name": "Nikhil Jain",
+    "age": 22,
+    "email": "nikhil.jain115@college.com",
+    "course": "Mechanical",
+    "isActive": true,
+    "address": { "city": "Indore", "state": "MP", "pincode": "452001" },
+    "marks": [
+      { "subject": "Thermal", "score": 76 },
+      { "subject": "Manufacturing", "score": 81 }
+    ],
+    "attendancePercentage": 83.1
+  },
+  {
+    "id": "S116",
+    "name": "Kavya Pillai",
+    "age": 20,
+    "email": "kavya.pillai116@college.com",
+    "course": "IT",
+    "isActive": true,
+    "address": { "city": "Trivandrum", "state": "Kerala", "pincode": "695001" },
+    "marks": [
+      { "subject": "UI/UX", "score": 87 },
+      { "subject": "Frontend", "score": 90 }
+    ],
+    "attendancePercentage": 91.8
+  },
+  {
+    "id": "S117",
+    "name": "Aditya Roy",
+    "age": 23,
+    "email": "aditya.roy117@college.com",
+    "course": "Electronics",
+    "isActive": false,
+    "address": { "city": "Bhopal", "state": "MP", "pincode": "462001" },
+    "marks": [
+      { "subject": "Embedded", "score": 72 },
+      { "subject": "Microcontrollers", "score": 75 }
+    ],
+    "attendancePercentage": 78.0
+  },
+  {
+    "id": "S118",
+    "name": "Riya Sen",
+    "age": 21,
+    "email": "riya.sen118@college.com",
+    "course": "Computer Science",
+    "isActive": true,
+    "address": { "city": "Kolkata", "state": "West Bengal", "pincode": "700002" },
+    "marks": [
+      { "subject": "DSA", "score": 93 },
+      { "subject": "Algorithms", "score": 90 }
+    ],
+    "attendancePercentage": 95.2
+  },
+  {
+    "id": "S119",
+    "name": "Manish Tiwari",
+    "age": 22,
+    "email": "manish.tiwari119@college.com",
+    "course": "Civil",
+    "isActive": true,
+    "address": { "city": "Varanasi", "state": "UP", "pincode": "221001" },
+    "marks": [
+      { "subject": "Structures", "score": 82 },
+      { "subject": "Concrete", "score": 79 }
+    ],
+    "attendancePercentage": 86.4
+  },
+  {
+    "id": "S120",
+    "name": "Shruti Kapoor",
+    "age": 20,
+    "email": "shruti.kapoor120@college.com",
+    "course": "IT",
+    "isActive": true,
+    "address": { "city": "Gurgaon", "state": "Haryana", "pincode": "122001" },
+    "marks": [
+      { "subject": "Cloud", "score": 88 },
+      { "subject": "DevOps", "score": 92 }
+    ],
+    "attendancePercentage": 93.7
+  }
+]
